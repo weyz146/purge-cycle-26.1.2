@@ -1,6 +1,7 @@
-# Mod binaries (download via Releases or python3 download_mods.py)
-client/mods/*.jar
-server/mods/*.jar
+# Mod binaries and downloaded runtime folders (download via Releases or download_mods.ps1 / .py)
+client/
+server/mods/
+server/config/
 *.zip
 *.part
 

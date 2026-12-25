@@ -10,25 +10,21 @@
 
 ---
 
-## Быстрая установка (для друзей)
+## Быстрое скачивание (для друзей)
 
-### Способ 1 — Prism Launcher / Modrinth App *(самый удобный, 1 клик)*
-1. Скачай файл [`Purge-Cycle-26.1.2-v1.0.mrpack`](./Purge-Cycle-26.1.2-v1.0.mrpack) из этого репозитория (или из раздела **Releases**).
-2. Импортируй `.mrpack` в **Prism Launcher** или **Modrinth App** — лаунчер сам поставит **Fabric 26.1.2 (Loader 0.20.1)**, скачает все 34 мода с проверкой SHA-512 и подключит датапак `purge_cycle`.
-3. В настройках профиля убедись, что выбрана **Java 25** и выделено **4096 МБ** (4 ГБ) ОЗУ.
+Перейди в раздел **[Releases → v1.0](https://github.com/weyz146/purge-cycle-26.1.2/releases/tag/v1.0)** и выбери удобный способ:
 
-### Способ 2 — Любой другой лаунчер *(TLauncher, Legacy Launcher, Официальный + Fabric Installer)*
-1. Установи профиль **Fabric 26.1.2** *(Fabric Loader `0.20.1`)* на **Java 25**.
-2. Склонируй или скачай ZIP этого репозитория и запусти один из встроенных авто-загрузчиков *(они сами скачают и проверят все 34 мода с Modrinth)*:
-   - **Windows (без Python — 1 клик в PowerShell):**
-     ```powershell
-     powershell -ExecutionPolicy Bypass -File .\download_mods.ps1
-     ```
-   - **Windows / macOS / Linux (с Python 3):**
-     ```bash
-     python3 download_mods.py
-     ```
-3. Скопируй содержимое созданной папки `client/` (`mods/` и `config/`) в папку `.minecraft` (предварительно очистив старую `mods/`).
+| Твой лаунчер | Что скачать | Как установить |
+| :--- | :--- | :--- |
+| **Prism Launcher** / **Modrinth App** *(рекомендуется)* | [`Purge-Cycle-26.1.2-v1.0.mrpack`](https://github.com/weyz146/purge-cycle-26.1.2/releases/download/v1.0/Purge-Cycle-26.1.2-v1.0.mrpack) *(~115 КБ)* | Импортируй файл в лаунчер — он сам поставит **Fabric 26.1.2 (`0.20.1`)**, скачает все 34 мода и подключит датапак `purge_cycle`. |
+| **Обычный / сторонний лаунчер** *(TLauncher, Legacy, Official + Fabric)* | [`Purge-Cycle-26.1.2-v1.0-client.zip`](https://github.com/weyz146/purge-cycle-26.1.2/releases/download/v1.0/Purge-Cycle-26.1.2-v1.0-client.zip) *(готовый архив)* | Установи профиль **Fabric 26.1.2 (`0.20.1`)** на **Java 25**, очисти старую папку `mods/` и распакуй содержимое архива (`mods/`, `config/`) в папку `.minecraft`. |
+| **Выделенный сервер / хостинг** | [`Purge-Cycle-26.1.2-v1.0-server.zip`](https://github.com/weyz146/purge-cycle-26.1.2/releases/download/v1.0/Purge-Cycle-26.1.2-v1.0-server.zip) *(19 серверных модов)* | Распакуй архив, запусти `install_fabric_server.bat` / `.sh` (Java 25) и стартуй `start.bat` / `.sh`. |
+
+> **Альтернатива:** при клонировании репозитория все моды скачиваются с Modrinth CDN одной командой:
+> - **Windows (без Python):** `powershell -ExecutionPolicy Bypass -File .\download_mods.ps1` *(или с `-Server`)*
+> - **Python 3 (Win/Mac/Linux):** `python3 download_mods.py` *(или с `--server`)*
+>
+> **Важно:** для Minecraft `26.1.2` обязательно выбери **Java 25** в настройках лаунчера и выдели **4096 МБ** (4 ГБ) ОЗУ *(хосту LAN на 8 игроков — **6144 МБ**)*!
 
 ---
 
