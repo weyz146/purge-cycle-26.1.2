@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "use": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": {
+              "purge_item": "fake_tnt"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "purge_cycle:gadgets/use_fake_tnt"
+  }
+}

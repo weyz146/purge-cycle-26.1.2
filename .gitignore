@@ -1,0 +1,14 @@
+# Mod binaries (download via Releases or python3 download_mods.py)
+client/mods/*.jar
+server/mods/*.jar
+*.zip
+*.part
+
+# Runtime / OS files
+.DS_Store
+__pycache__/
+logs/
+crash-reports/
+world/
+libraries/
+eula.txt

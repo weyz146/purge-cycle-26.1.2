@@ -1,0 +1,1 @@
+$tellraw @a[tag=pc_bviewer] ["",{text:"  [Заказать] ",color:"red",bold:true,click_event:{action:"run_command",command:"/trigger bounty set $(btn_val)"}},{selector:"@s",color:"white"},{text:" — текущая награда: ",color:"gray"},{score:{name:"#tb",objective:"pc_sys"},color:"aqua",bold:true},{text:" алм.",color:"aqua"}]

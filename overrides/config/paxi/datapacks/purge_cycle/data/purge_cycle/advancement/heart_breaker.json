@@ -1,0 +1,24 @@
+{
+  "parent": "purge_cycle:first_coalition",
+  "display": {
+    "icon": {
+      "id": "minecraft:lodestone"
+    },
+    "title": {
+      "text": "Крушитель знамён",
+      "color": "dark_purple"
+    },
+    "description": {
+      "text": "Прорвись на чужую базу в Судную ночь и разрушь Сердце Коалиции.",
+      "color": "gray"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

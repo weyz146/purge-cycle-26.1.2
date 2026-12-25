@@ -1,0 +1,24 @@
+{
+  "parent": "purge_cycle:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:shield"
+    },
+    "title": {
+      "text": "Пакт крови",
+      "color": "aqua"
+    },
+    "description": {
+      "text": "Создай свою коалицию или вступи в существующую (до 3 игроков).",
+      "color": "gray"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Строка игрока в /trigger top (выполняется as каждый игрок, шлёт @a[tag=pc_viewer])
+execute if score @s pc_id = #boss_id pc_sys if score #boss_pts pc_sys matches 1.. run tellraw @a[tag=pc_viewer] ["",{text:"👑 ",color:"gold",bold:true},{selector:"@s",color:"gold",bold:true},{text:" — ",color:"dark_gray"},{score:{name:"@s",objective:"pc_points"},color:"green",bold:true},{text:" ОВ",color:"green"}]
+execute unless score @s pc_id = #boss_id pc_sys run tellraw @a[tag=pc_viewer] ["",{text:"• ",color:"yellow"},{selector:"@s",color:"white"},{text:" — ",color:"dark_gray"},{score:{name:"@s",objective:"pc_points"},color:"green"},{text:" ОВ",color:"green"}]
+execute if score @s pc_id = #boss_id pc_sys if score #boss_pts pc_sys matches ..0 run tellraw @a[tag=pc_viewer] ["",{text:"• ",color:"yellow"},{selector:"@s",color:"white"},{text:" — ",color:"dark_gray"},{score:{name:"@s",objective:"pc_points"},color:"green"},{text:" ОВ",color:"green"}]

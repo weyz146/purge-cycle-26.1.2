@@ -1,0 +1,24 @@
+{
+  "parent": "purge_cycle:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:clock"
+    },
+    "title": {
+      "text": "Дожить до рассвета",
+      "color": "green"
+    },
+    "description": {
+      "text": "Переживи Судную ночь активно на поверхности (Y >= 45).",
+      "color": "gray"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

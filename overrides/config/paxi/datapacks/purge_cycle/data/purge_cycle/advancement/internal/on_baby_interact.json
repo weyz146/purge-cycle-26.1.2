@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "interacted_baby": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:name_tag",
+            "minecraft:golden_dandelion"
+          ]
+        },
+        "entity": {
+          "flags": {
+            "is_baby": true
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "purge_cycle:sabotage/on_baby_interact"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "purge_cycle:claim_bounty",
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_helmet"
+    },
+    "title": {
+      "text": "Цареубийца",
+      "color": "gold",
+      "bold": true
+    },
+    "description": {
+      "text": "Убей лидера рейтинга [БОСС] в Судную ночь и забери 15% его очков влияния.",
+      "color": "gray"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

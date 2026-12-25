@@ -1,0 +1,1 @@
+give @s minecraft:amethyst_shard[custom_name={text:"✦ Осколок Знамени",color:"light_purple",bold:true,italic:false},lore=[{text:"Боевой трофей за разрушение Сердца Коалиции",color:"gray",italic:false},{text:"в Судную ночь!",color:"red",italic:false}],enchantment_glint_override=true,custom_data={purge_item:"banner_shard"}] 1

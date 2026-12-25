@@ -1,0 +1,9 @@
+# Кликабельный каталог Чёрного рынка
+tellraw @s ["",{text:"======= 🕶 ЧЁРНЫЙ РЫНОК (Баланс: ",color:"dark_purple",bold:true},{score:{name:"@s",objective:"pc_tokens"},color:"light_purple",bold:true},{text:" ЧР) =======",color:"dark_purple",bold:true}]
+tellraw @s ["",{text:"  [Купить 2 ЧР] ",color:"green",bold:true,click_event:{action:"run_command",command:"/trigger market set 11"}},{text:"Фейк-динамит (×2) ",color:"red",bold:true},{text:"— взрыв с дымом и отбрасыванием без урона блокам",color:"gray"}]
+tellraw @s ["",{text:"  [Купить 2 ЧР] ",color:"green",bold:true,click_event:{action:"run_command",command:"/trigger market set 12"}},{text:"Свиток паники (×2) ",color:"yellow",bold:true},{text:"— звук крипера/Вардена за спиной врага",color:"gray"}]
+tellraw @s ["",{text:"  [Купить 3 ЧР] ",color:"green",bold:true,click_event:{action:"run_command",command:"/trigger market set 13"}},{text:"Дымовая шашка (×2) ",color:"white",bold:true},{text:"— облако дыма + слепота врагам + Скорость II",color:"gray"}]
+tellraw @s ["",{text:"  [Купить 3 ЧР] ",color:"green",bold:true,click_event:{action:"run_command",command:"/trigger market set 14"}},{text:"Подставной маяк (×1) ",color:"gold",bold:true},{text:"— яркий шумный луч-приманка на 15 сек",color:"gray"}]
+tellraw @s ["",{text:"  [Купить 4 ЧР] ",color:"green",bold:true,click_event:{action:"run_command",command:"/trigger market set 15"}},{text:"Компас Охотника (×1) ",color:"aqua",bold:true},{text:"— 30с пеленг ближайшего врага (Судная ночь)",color:"gray"}]
+tellraw @s ["",{text:"  [Купить 5 ЧР] ",color:"green",bold:true,click_event:{action:"run_command",command:"/trigger market set 16"}},{text:"Досье Разведки (×1) ",color:"light_purple",bold:true},{text:"— личный слив квадрата ±80 бл. цели (Судная ночь)",color:"gray"}]
+tellraw @s ["",{text:"[← Назад в меню]",color:"yellow",click_event:{action:"run_command",command:"/trigger menu"}}]

@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "use": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": {
+              "purge_item": "hunter_compass"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "purge_cycle:gadgets/use_hunter_compass"
+  }
+}

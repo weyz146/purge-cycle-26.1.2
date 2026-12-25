@@ -1,0 +1,1 @@
+give @s minecraft:rotten_flesh[custom_name={text:"✉ Улика саботажа",color:"dark_green",bold:true,italic:false},lore=[{text:"Выброси клавишей Q в радиусе 22 блоков",color:"gray",italic:false},{text:"от цели диверсии или Сердца её коалиции!",color:"yellow",italic:false}],enchantment_glint_override=true,custom_data={purge_item:"sabotage_evidence"}] 1

@@ -1,0 +1,24 @@
+{
+  "parent": "purge_cycle:survive_purge",
+  "display": {
+    "icon": {
+      "id": "minecraft:chest"
+    },
+    "title": {
+      "text": "Сундук раздора",
+      "color": "gold"
+    },
+    "description": {
+      "text": "Первым доберись до Аирдропа и захвати его в разгар Судной ночи.",
+      "color": "gray"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
