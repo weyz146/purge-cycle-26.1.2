@@ -30,9 +30,9 @@
 
 | Мод | Версия | Сторона | Описание |
 | :--- | :--- | :---: | :--- |
-| [Sodium](https://modrinth.com/mod/sodium) | `mc26.1.2-0.9.4-fabric` | Client | A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter. |
-| [Sodium Extra](https://modrinth.com/mod/sodium-extra) | `mc26.1.2-0.9.6+fabric` | Client | A Sodium addon that adds features that shouldn't be in Sodium. |
-| [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) | `mc26.1.2-2.2.9+fabric` | Client | Alternative Options Menu for Sodium |
+| [Sodium](https://modrinth.com/mod/sodium) | `mc26.1.2-0.9.2-fabric` | Client | A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter. |
+| [Sodium Extra](https://modrinth.com/mod/sodium-extra) | `mc26.1.2-0.9.5+fabric` | Client | A Sodium addon that adds features that shouldn't be in Sodium. |
+| [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) | `mc26.1.2-2.2.6+fabric` | Client | Alternative Options Menu for Sodium |
 | [Iris Shaders](https://modrinth.com/mod/iris) | `1.11.4+26.1-fabric` | Client | A modern shader pack loader for Minecraft intended to be compatible with existing OptiFine shader packs |
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | `1.15.4+26.1-fabric` | Client | Speed up immediate mode rendering in Minecraft |
 | [Entity Culling](https://modrinth.com/mod/entityculling) | `1.12.3` | Client | Using async path-tracing to hide Block-/Entities that are not visible |
@@ -47,7 +47,7 @@
 
 | Мод | Версия | Сторона | Описание |
 | :--- | :--- | :---: | :--- |
-| [Simple Voice Chat](https://modrinth.com/mod/simple-voice-chat) | `fabric-2.6.22+26.1.2` | Client + Server | A working voice chat in Minecraft! |
+| [Simple Voice Chat](https://modrinth.com/mod/simple-voice-chat) | `fabric-2.6.28+26.1.2` | Client + Server | A working voice chat in Minecraft! |
 | [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) | `fabric-1.5.5+26.1.2` | Client | A Minecraft mod that provides realistic sound attenuation, reverberation, and absorption through blocks. |
 | [e4mc](https://modrinth.com/mod/e4mc) | `6.2.3-fabric-modern` | Client | Open a LAN server to anyone, anywhere, anytime. |
 | [Voice Bridge for e4mc](https://modrinth.com/mod/voice-bridge-for-e4mc) | `1.2.0+26.3` | Client | Routes Simple Voice Chat through an e4mc-shared Minecraft connection without UDP port forwarding. |
