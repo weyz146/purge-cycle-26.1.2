@@ -17,8 +17,8 @@
 | Твой лаунчер | Что скачать | Как установить |
 | :--- | :--- | :--- |
 | **Prism Launcher** / **Modrinth App** *(рекомендуется)* | [`Purge-Cycle-26.1.2-v1.0.mrpack`](https://github.com/weyz146/purge-cycle-26.1.2/releases/download/v1.0/Purge-Cycle-26.1.2-v1.0.mrpack) *(~115 КБ)* | Импортируй файл в лаунчер — он сам поставит **Fabric 26.1.2 (`0.20.1`)**, скачает все 34 мода и подключит датапак `purge_cycle`. |
-| **Обычный / сторонний лаунчер** *(TLauncher, Legacy, Official + Fabric)* | [`Purge-Cycle-26.1.2-v1.0-client.zip`](https://github.com/weyz146/purge-cycle-26.1.2/releases/download/v1.0/Purge-Cycle-26.1.2-v1.0-client.zip) *(готовый архив)* | Установи профиль **Fabric 26.1.2 (`0.20.1`)** на **Java 25**, очисти старую папку `mods/` и распакуй содержимое архива (`mods/`, `config/`) в папку `.minecraft`. |
-| **Выделенный сервер / хостинг** | [`Purge-Cycle-26.1.2-v1.0-server.zip`](https://github.com/weyz146/purge-cycle-26.1.2/releases/download/v1.0/Purge-Cycle-26.1.2-v1.0-server.zip) *(19 серверных модов)* | Распакуй архив, запусти `install_fabric_server.bat` / `.sh` (Java 25) и стартуй `start.bat` / `.sh`. |
+| **Обычный / сторонний лаунчер** *(TLauncher, Legacy, Official + Fabric)* | [`Purge-Cycle-26.1.2-v1.0-client.zip`](https://github.com/weyz146/purge-cycle-26.1.2/releases/download/v1.0/Purge-Cycle-26.1.2-v1.0-client.zip) *(33.2 МБ)* | Установи профиль **Fabric 26.1.2 (`0.20.1`)** на **Java 25**, очисти старую папку `mods/` и распакуй содержимое архива (`mods/`, `config/`) в папку `.minecraft`. |
+| **Выделенный сервер / хостинг** | [`Purge-Cycle-26.1.2-v1.0-server.zip`](https://github.com/weyz146/purge-cycle-26.1.2/releases/download/v1.0/Purge-Cycle-26.1.2-v1.0-server.zip) *(24.2 МБ, 19 модов)* | Распакуй архив, запусти `install_fabric_server.bat` / `.sh` (Java 25) и стартуй `start.bat` / `.sh`. |
 
 > **Альтернатива:** при клонировании репозитория все моды скачиваются с Modrinth CDN одной командой:
 > - **Windows (без Python):** `powershell -ExecutionPolicy Bypass -File .\download_mods.ps1` *(или с `-Server`)*
