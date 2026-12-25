@@ -1,6 +1,6 @@
 # MODLIST — СУДНЫЙ ЦИКЛ v1.0 (Fabric 26.1.2 / Loader 0.20.1)
 
-- **Всего модов на клиенте:** `34`
+- **Всего модов на клиенте:** `35`
 - **Всего модов на выделенном сервере:** `19` *(автоматически исключены рендер- и LAN-моды)*
 - **Авторский глобальный датапак:** `purge_cycle` *(загружается автоматически через Paxi в каждый новый мир, pack_format [101, 1])*
 
@@ -50,6 +50,7 @@
 | [Simple Voice Chat](https://modrinth.com/mod/simple-voice-chat) | `fabric-2.6.22+26.1.2` | Client + Server | A working voice chat in Minecraft! |
 | [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) | `fabric-1.5.5+26.1.2` | Client | A Minecraft mod that provides realistic sound attenuation, reverberation, and absorption through blocks. |
 | [e4mc](https://modrinth.com/mod/e4mc) | `6.2.3-fabric-modern` | Client | Open a LAN server to anyone, anywhere, anytime. |
+| [Voice Bridge for e4mc](https://modrinth.com/mod/voice-bridge-for-e4mc) | `1.2.0+26.3` | Client | Routes Simple Voice Chat through an e4mc-shared Minecraft connection without UDP port forwarding. |
 | [LAN World Plug-n-Play (mcwifipnp)](https://modrinth.com/mod/mcwifipnp) | `2.0.8` | Client | LAN World Plug-n-Play (mcwifipnp) |
 | [No Chat Reports](https://modrinth.com/mod/no-chat-reports) | `Fabric-MC26.1-v2.19.3` | Client + Server | Makes chat unreportable (where possible) |
 

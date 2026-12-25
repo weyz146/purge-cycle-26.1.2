@@ -2,7 +2,7 @@
 .SYNOPSIS
   Purge Cycle SMP (Fabric 26.1.2) - Автоскачивание всех модов без Python (Windows PowerShell)
 .EXAMPLE
-  .\download_mods.ps1          # Собирает .\client\ (34 мода + конфиги + датапак)
+  .\download_mods.ps1          # Собирает .\client\ (35 модов + конфиги + датапак)
   .\download_mods.ps1 -Server  # Собирает .\server\ (19 серверных модов + конфиги + датапак)
 #>
 param(

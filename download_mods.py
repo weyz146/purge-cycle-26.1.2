@@ -2,7 +2,7 @@
 """
 Purge Cycle SMP (Fabric 26.1.2) - Automatic Mod Downloader from .mrpack
 Usage:
-  python3 download_mods.py           # builds ./client/ (34 client mods + config/paxi datapack)
+  python3 download_mods.py           # builds ./client/ (35 client mods + config/paxi datapack)
   python3 download_mods.py --server  # builds ./server/ (19 server mods + config/paxi datapack)
 """
 
